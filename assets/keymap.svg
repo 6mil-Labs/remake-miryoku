@@ -1,1385 +1,1401 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3692" viewBox="0 0 1200 3692" role="img" aria-labelledby="title description">
-<title id="title">REMAKE Miryoku — all layers</title>
-<desc id="description">36-key REMAKE split keyboard. Each layer is shown in typing orientation with staggered columns and three thumbs per hand. Lower legends on dual-function keys show hold actions; tinted thumbs on sublayers mark the held selector. Down triangles are transparent bindings, and dashes are disabled bindings. Colors use Modus Operandi.</desc>
-<metadata>keyboard.toml sha256: 3b58a4ac3923bdce55f2812a13186c9b39f89a5bb9f9535e6812ea4a6493463e; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
-<style>
-text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
-.binding text{fill:#000000}
-.dim{fill:#595959}.binding .dim{fill:#595959}
-.title{font-size:30px;font-weight:700}
-.heading{font-size:21px;font-weight:700}.caption{font-size:14px}
-.legend{font-size:15px}.main{font-size:21px;font-weight:600}
-.sub{font-size:12px}.flag{font-size:9px;font-weight:700;letter-spacing:1px}
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 612 792" role="img" aria-labelledby="title description">
+  <title id="title">REMAKE Miryoku · printable keymap</title>
+  <desc id="description">All seven REMAKE Miryoku layers on one portrait US Letter page. Base is centered above two columns: left-thumb layers Nav, Mouse, Media on the left; right-thumb layers Num, Sym, Fun on the right. Physical key positions and existing layer colors are preserved. Large legends are tap actions, colored lower legends are hold actions, tinted thumbs mark held selectors, and dashes are disabled bindings.</desc>
+  <metadata>keyboard.toml sha256: 3b58a4ac3923bdce55f2812a13186c9b39f89a5bb9f9535e6812ea4a6493463e; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
+  <style>text{font-family:"DejaVu Sans",sans-serif}
+.binding text{fill:#000000;text-anchor:middle}
+.binding .main{font-weight:600}.binding .flag{font-weight:700;letter-spacing:1px}
 .key{fill:#f2f2f2;stroke:#595959;stroke-width:1.3}
 .disabled{fill:#e0e0e0;stroke:#595959;stroke-width:1}
 .transparent{fill:#ffffff;stroke:#595959;stroke-dasharray:4 3}
-</style>
-<rect width="1200" height="3692" fill="#ffffff"/>
-<text class="title" x="600" y="48">REMAKE Miryoku · keymap</text>
-<text class="caption dim" x="600" y="78">36 keys · three thumbs per hand · US symbol legends</text>
-<text class="legend" x="600" y="110">Tap: large legend · Hold: colored lower legend · ▽ transparent · — disabled</text>
-<g id="layer-0" data-layer="Base">
-<rect x="60" y="146" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="162" width="300" height="38" rx="9" fill="#f8f0d0"/>
-<text class="heading" x="600" y="189" style="fill:#624416">0 · Base</text>
-<text class="caption dim" x="600" y="222">Tap for typing. Hold a colored thumb to access its matching layer.</text>
-<g class="binding" data-row="0" data-col="0" data-action="Q" transform="translate(146 340) rotate(0)">
-<title>Base (0,0): Q</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Q</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="W" transform="translate(226 292) rotate(0)">
-<title>Base (0,1): W</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">W</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="F" transform="translate(306 268) rotate(0)">
-<title>Base (0,2): F</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="P" transform="translate(386 294) rotate(0)">
-<title>Base (0,3): P</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">P</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="B" transform="translate(466 304) rotate(0)">
-<title>Base (0,4): B</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">B</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="J" transform="translate(766 304) rotate(0)">
-<title>Base (0,5): J</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">J</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="L" transform="translate(846 294) rotate(0)">
-<title>Base (0,6): L</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="U" transform="translate(926 268) rotate(0)">
-<title>Base (0,7): U</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">U</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="Y" transform="translate(1006 292) rotate(0)">
-<title>Base (0,8): Y</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Y</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="Quote" transform="translate(1086 340) rotate(0)">
-<title>Base (0,9): Quote</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">&#x27;</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="MT(A,LGui)" transform="translate(146 412) rotate(0)">
-<title>Base (1,0): MT(A,LGui)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">A</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L GUI</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="MT(R,LAlt)" transform="translate(226 364) rotate(0)">
-<title>Base (1,1): MT(R,LAlt)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">R</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="MT(S,LCtrl)" transform="translate(306 340) rotate(0)">
-<title>Base (1,2): MT(S,LCtrl)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">S</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="MT(T,LShift)" transform="translate(386 366) rotate(0)">
-<title>Base (1,3): MT(T,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">T</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="G" transform="translate(466 376) rotate(0)">
-<title>Base (1,4): G</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">G</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="M" transform="translate(766 376) rotate(0)">
-<title>Base (1,5): M</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">M</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="MT(N,RShift)" transform="translate(846 366) rotate(0)">
-<title>Base (1,6): MT(N,RShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">N</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="MT(E,RCtrl)" transform="translate(926 340) rotate(0)">
-<title>Base (1,7): MT(E,RCtrl)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">E</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="MT(I,LAlt)" transform="translate(1006 364) rotate(0)">
-<title>Base (1,8): MT(I,LAlt)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">I</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="MT(O,RGui)" transform="translate(1086 412) rotate(0)">
-<title>Base (1,9): MT(O,RGui)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">O</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R GUI</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="Z" transform="translate(146 484) rotate(0)">
-<title>Base (2,0): Z</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Z</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="MT(X,RAlt)" transform="translate(226 436) rotate(0)">
-<title>Base (2,1): MT(X,RAlt)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">X</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="C" transform="translate(306 412) rotate(0)">
-<title>Base (2,2): C</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">C</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="D" transform="translate(386 438) rotate(0)">
-<title>Base (2,3): D</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">D</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="V" transform="translate(466 448) rotate(0)">
-<title>Base (2,4): V</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">V</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="K" transform="translate(766 448) rotate(0)">
-<title>Base (2,5): K</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">K</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="H" transform="translate(846 438) rotate(0)">
-<title>Base (2,6): H</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">H</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="Comma" transform="translate(926 412) rotate(0)">
-<title>Base (2,7): Comma</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">,</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="MT(Dot,RAlt)" transform="translate(1006 436) rotate(0)">
-<title>Base (2,8): MT(Dot,RAlt)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">.</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="Slash" transform="translate(1086 484) rotate(0)">
-<title>Base (2,9): Slash</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">/</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="LT(3,Escape,THUMB)" transform="translate(387 511) rotate(0)">
-<title>Base (3,2): LT(3,Escape,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8e6f5;stroke:#721045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Esc</text>
-<text class="sub" x="0" y="22" style="fill:#721045" textLength="64" lengthAdjust="spacingAndGlyphs">hold: Media</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="LT(1,Space,THUMB)" transform="translate(480 523) rotate(15)">
-<title>Base (3,3): LT(1,Space,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Space</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045">hold: Nav</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="LT(2,Tab,THUMB)" transform="translate(561 558) rotate(30)">
-<title>Base (3,4): LT(2,Tab,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Tab</text>
-<text class="sub" x="0" y="22" style="fill:#003497" textLength="64" lengthAdjust="spacingAndGlyphs">hold: Mouse</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="LT(5,Enter,THUMB)" transform="translate(671 558) rotate(-30)">
-<title>Base (3,5): LT(5,Enter,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f2fa;stroke:#005077;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Enter</text>
-<text class="sub" x="0" y="22" style="fill:#005077">hold: Sym</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="LT(4,Backspace,THUMB)" transform="translate(752 523) rotate(-15)">
-<title>Base (3,6): LT(4,Backspace,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#c0e7d4;stroke:#124b41;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Bksp</text>
-<text class="sub" x="0" y="22" style="fill:#124b41">hold: Num</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="LT(6,Delete,THUMB)" transform="translate(845 511) rotate(0)">
-<title>Base (3,7): LT(6,Delete,THUMB)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ffe8e8;stroke:#7f0000;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Del</text>
-<text class="sub" x="0" y="22" style="fill:#7f0000">hold: Fun</text>
-</g>
-</g>
-<g id="layer-1" data-layer="Nav">
-<rect x="60" y="632" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="648" width="300" height="38" rx="9" fill="#e0f6e0"/>
-<text class="heading" x="600" y="675" style="fill:#2a5045">1 · Nav</text>
-<text class="caption dim" x="600" y="708">Hold Space thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 826) rotate(0)">
-<title>Nav (0,0): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 778) rotate(0)">
-<title>Nav (0,1): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 754) rotate(0)">
-<title>Nav (0,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 780) rotate(0)">
-<title>Nav (0,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 790) rotate(0)">
-<title>Nav (0,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 790) rotate(0)">
-<title>Nav (0,5): Macro(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Redo</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045">macro 0</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="WM(Insert,LShift)" transform="translate(846 780) rotate(0)">
-<title>Nav (0,6): WM(Insert,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Paste</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045" textLength="64" lengthAdjust="spacingAndGlyphs">Shift+Insert</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="WM(Insert,LCtrl)" transform="translate(926 754) rotate(0)">
-<title>Nav (0,7): WM(Insert,LCtrl)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Copy</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045" textLength="64" lengthAdjust="spacingAndGlyphs">Ctrl+Insert</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="WM(Delete,LShift)" transform="translate(1006 778) rotate(0)">
-<title>Nav (0,8): WM(Delete,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Cut</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045">Shift+Del</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="Undo" transform="translate(1086 826) rotate(0)">
-<title>Nav (0,9): Undo</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Undo</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 898) rotate(0)">
-<title>Nav (1,0): LGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L GUI</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 850) rotate(0)">
-<title>Nav (1,1): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 826) rotate(0)">
-<title>Nav (1,2): LCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 852) rotate(0)">
-<title>Nav (1,3): LShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">L Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 862) rotate(0)">
-<title>Nav (1,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="CapsWordToggle" transform="translate(766 862) rotate(0)">
-<title>Nav (1,5): CapsWordToggle</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:12.2px">Caps Word</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="Left" transform="translate(846 852) rotate(0)">
-<title>Nav (1,6): Left</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">←</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="Down" transform="translate(926 826) rotate(0)">
-<title>Nav (1,7): Down</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">↓</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="Up" transform="translate(1006 850) rotate(0)">
-<title>Nav (1,8): Up</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">↑</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="Right" transform="translate(1086 898) rotate(0)">
-<title>Nav (1,9): Right</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">→</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 970) rotate(0)">
-<title>Nav (2,0): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 922) rotate(0)">
-<title>Nav (2,1): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 898) rotate(0)">
-<title>Nav (2,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 924) rotate(0)">
-<title>Nav (2,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 934) rotate(0)">
-<title>Nav (2,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="Insert" transform="translate(766 934) rotate(0)">
-<title>Nav (2,5): Insert</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Insert</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="Home" transform="translate(846 924) rotate(0)">
-<title>Nav (2,6): Home</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Home</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="PageDown" transform="translate(926 898) rotate(0)">
-<title>Nav (2,7): PageDown</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Pg Dn</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="PageUp" transform="translate(1006 922) rotate(0)">
-<title>Nav (2,8): PageUp</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Pg Up</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="End" transform="translate(1086 970) rotate(0)">
-<title>Nav (2,9): End</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">End</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 997) rotate(0)">
-<title>Nav (3,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 1009) rotate(15)">
-<title>Nav (3,3): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#2a5045">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Space</text>
-<text class="sub" x="0" y="22" style="fill:#2a5045">Nav</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 1044) rotate(30)">
-<title>Nav (3,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="Enter" transform="translate(671 1044) rotate(-30)">
-<title>Nav (3,5): Enter</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Enter</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="Backspace" transform="translate(752 1009) rotate(-15)">
-<title>Nav (3,6): Backspace</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Bksp</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="Delete" transform="translate(845 997) rotate(0)">
-<title>Nav (3,7): Delete</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Del</text>
-</g>
-</g>
-<g id="layer-2" data-layer="Mouse">
-<rect x="60" y="1118" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="1134" width="300" height="38" rx="9" fill="#ecedff"/>
-<text class="heading" x="600" y="1161" style="fill:#003497">2 · Mouse</text>
-<text class="caption dim" x="600" y="1194">Hold Tab thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 1312) rotate(0)">
-<title>Mouse (0,0): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 1264) rotate(0)">
-<title>Mouse (0,1): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 1240) rotate(0)">
-<title>Mouse (0,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 1266) rotate(0)">
-<title>Mouse (0,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 1276) rotate(0)">
-<title>Mouse (0,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 1276) rotate(0)">
-<title>Mouse (0,5): Macro(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Redo</text>
-<text class="sub" x="0" y="22" style="fill:#003497">macro 0</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="WM(Insert,LShift)" transform="translate(846 1266) rotate(0)">
-<title>Mouse (0,6): WM(Insert,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Paste</text>
-<text class="sub" x="0" y="22" style="fill:#003497" textLength="64" lengthAdjust="spacingAndGlyphs">Shift+Insert</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="WM(Insert,LCtrl)" transform="translate(926 1240) rotate(0)">
-<title>Mouse (0,7): WM(Insert,LCtrl)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Copy</text>
-<text class="sub" x="0" y="22" style="fill:#003497" textLength="64" lengthAdjust="spacingAndGlyphs">Ctrl+Insert</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="WM(Delete,LShift)" transform="translate(1006 1264) rotate(0)">
-<title>Mouse (0,8): WM(Delete,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Cut</text>
-<text class="sub" x="0" y="22" style="fill:#003497">Shift+Del</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="Undo" transform="translate(1086 1312) rotate(0)">
-<title>Mouse (0,9): Undo</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Undo</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 1384) rotate(0)">
-<title>Mouse (1,0): LGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L GUI</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 1336) rotate(0)">
-<title>Mouse (1,1): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 1312) rotate(0)">
-<title>Mouse (1,2): LCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 1338) rotate(0)">
-<title>Mouse (1,3): LShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">L Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 1348) rotate(0)">
-<title>Mouse (1,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 1348) rotate(0)">
-<title>Mouse (1,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="MouseLeft" transform="translate(846 1338) rotate(0)">
-<title>Mouse (1,6): MouseLeft</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">←</text>
-<text class="sub" x="0" y="22" style="fill:#003497">mouse</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="MouseDown" transform="translate(926 1312) rotate(0)">
-<title>Mouse (1,7): MouseDown</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">↓</text>
-<text class="sub" x="0" y="22" style="fill:#003497">mouse</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="MouseUp" transform="translate(1006 1336) rotate(0)">
-<title>Mouse (1,8): MouseUp</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">↑</text>
-<text class="sub" x="0" y="22" style="fill:#003497">mouse</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="MouseRight" transform="translate(1086 1384) rotate(0)">
-<title>Mouse (1,9): MouseRight</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">→</text>
-<text class="sub" x="0" y="22" style="fill:#003497">mouse</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 1456) rotate(0)">
-<title>Mouse (2,0): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 1408) rotate(0)">
-<title>Mouse (2,1): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 1384) rotate(0)">
-<title>Mouse (2,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 1410) rotate(0)">
-<title>Mouse (2,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 1420) rotate(0)">
-<title>Mouse (2,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 1420) rotate(0)">
-<title>Mouse (2,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="MouseWheelLeft" transform="translate(846 1410) rotate(0)">
-<title>Mouse (2,6): MouseWheelLeft</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">←</text>
-<text class="sub" x="0" y="22" style="fill:#003497">scroll</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="MouseWheelDown" transform="translate(926 1384) rotate(0)">
-<title>Mouse (2,7): MouseWheelDown</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">↓</text>
-<text class="sub" x="0" y="22" style="fill:#003497">scroll</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="MouseWheelUp" transform="translate(1006 1408) rotate(0)">
-<title>Mouse (2,8): MouseWheelUp</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">↑</text>
-<text class="sub" x="0" y="22" style="fill:#003497">scroll</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="MouseWheelRight" transform="translate(1086 1456) rotate(0)">
-<title>Mouse (2,9): MouseWheelRight</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">→</text>
-<text class="sub" x="0" y="22" style="fill:#003497">scroll</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 1483) rotate(0)">
-<title>Mouse (3,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 1495) rotate(15)">
-<title>Mouse (3,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 1530) rotate(30)">
-<title>Mouse (3,4): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#003497">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Tab</text>
-<text class="sub" x="0" y="22" style="fill:#003497">Mouse</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="MouseBtn2" transform="translate(671 1530) rotate(-30)">
-<title>Mouse (3,5): MouseBtn2</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:11.0px">Right click</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="MouseBtn1" transform="translate(752 1495) rotate(-15)">
-<title>Mouse (3,6): MouseBtn1</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:11.0px">Left click</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="MouseBtn3" transform="translate(845 1483) rotate(0)">
-<title>Mouse (3,7): MouseBtn3</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:11.0px">Middle click</text>
-</g>
-</g>
-<g id="layer-3" data-layer="Media">
-<rect x="60" y="1604" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="1620" width="300" height="38" rx="9" fill="#f8e6f5"/>
-<text class="heading" x="600" y="1647" style="fill:#721045">3 · Media</text>
-<text class="caption dim" x="600" y="1680">Hold Esc thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 1798) rotate(0)">
-<title>Media (0,0): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 1750) rotate(0)">
-<title>Media (0,1): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 1726) rotate(0)">
-<title>Media (0,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 1752) rotate(0)">
-<title>Media (0,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 1762) rotate(0)">
-<title>Media (0,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 1762) rotate(0)">
-<title>Media (0,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 1752) rotate(0)">
-<title>Media (0,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 1726) rotate(0)">
-<title>Media (0,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 1750) rotate(0)">
-<title>Media (0,8): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="No" transform="translate(1086 1798) rotate(0)">
-<title>Media (0,9): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 1870) rotate(0)">
-<title>Media (1,0): LGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L GUI</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 1822) rotate(0)">
-<title>Media (1,1): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 1798) rotate(0)">
-<title>Media (1,2): LCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 1824) rotate(0)">
-<title>Media (1,3): LShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">L Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 1834) rotate(0)">
-<title>Media (1,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 1834) rotate(0)">
-<title>Media (1,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="MediaPrevTrack" transform="translate(846 1824) rotate(0)">
-<title>Media (1,6): MediaPrevTrack</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:13.8px">Previous</text>
-<text class="sub" x="0" y="22" style="fill:#721045">track</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="AudioVolDown" transform="translate(926 1798) rotate(0)">
-<title>Media (1,7): AudioVolDown</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Vol −</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="AudioVolUp" transform="translate(1006 1822) rotate(0)">
-<title>Media (1,8): AudioVolUp</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Vol +</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="MediaNextTrack" transform="translate(1086 1870) rotate(0)">
-<title>Media (1,9): MediaNextTrack</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Next</text>
-<text class="sub" x="0" y="22" style="fill:#721045">track</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 1942) rotate(0)">
-<title>Media (2,0): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 1894) rotate(0)">
-<title>Media (2,1): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 1870) rotate(0)">
-<title>Media (2,2): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 1896) rotate(0)">
-<title>Media (2,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 1906) rotate(0)">
-<title>Media (2,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="User7" transform="translate(766 1906) rotate(0)">
-<title>Media (2,5): User7</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:12.2px">USB / BLE</text>
-<text class="sub" x="0" y="22" style="fill:#003497">toggle</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="User0" transform="translate(846 1896) rotate(0)">
-<title>Media (2,6): User0</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">BT 0</text>
-<text class="sub" x="0" y="22" style="fill:#003497">profile</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="User1" transform="translate(926 1870) rotate(0)">
-<title>Media (2,7): User1</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">BT 1</text>
-<text class="sub" x="0" y="22" style="fill:#003497">profile</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="User2" transform="translate(1006 1894) rotate(0)">
-<title>Media (2,8): User2</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">BT 2</text>
-<text class="sub" x="0" y="22" style="fill:#003497">profile</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="User3" transform="translate(1086 1942) rotate(0)">
-<title>Media (2,9): User3</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">BT 3</text>
-<text class="sub" x="0" y="22" style="fill:#003497">profile</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 1969) rotate(0)">
-<title>Media (3,2): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8e6f5;stroke:#721045;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#721045">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Esc</text>
-<text class="sub" x="0" y="22" style="fill:#721045">Media</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 1981) rotate(15)">
-<title>Media (3,3): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 2016) rotate(30)">
-<title>Media (3,4): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="MediaStop" transform="translate(671 2016) rotate(-30)">
-<title>Media (3,5): MediaStop</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Stop</text>
-<text class="sub" x="0" y="22" style="fill:#721045">media</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="MediaPlayPause" transform="translate(752 1981) rotate(-15)">
-<title>Media (3,6): MediaPlayPause</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:11.0px">Play / pause</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="AudioMute" transform="translate(845 1969) rotate(0)">
-<title>Media (3,7): AudioMute</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Mute</text>
-</g>
-</g>
-<g id="layer-4" data-layer="Num">
-<rect x="60" y="2090" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="2106" width="300" height="38" rx="9" fill="#c0e7d4"/>
-<text class="heading" x="600" y="2133" style="fill:#124b41">4 · Num</text>
-<text class="caption dim" x="600" y="2166">Hold Bksp thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="LeftBracket" transform="translate(146 2284) rotate(0)">
-<title>Num (0,0): LeftBracket</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">[</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="7" transform="translate(226 2236) rotate(0)">
-<title>Num (0,1): 7</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">7</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="8" transform="translate(306 2212) rotate(0)">
-<title>Num (0,2): 8</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">8</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="9" transform="translate(386 2238) rotate(0)">
-<title>Num (0,3): 9</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">9</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="RightBracket" transform="translate(466 2248) rotate(0)">
-<title>Num (0,4): RightBracket</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">]</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 2248) rotate(0)">
-<title>Num (0,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 2238) rotate(0)">
-<title>Num (0,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 2212) rotate(0)">
-<title>Num (0,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 2236) rotate(0)">
-<title>Num (0,8): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 2284) rotate(0)">
-<title>Num (0,9): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="Semicolon" transform="translate(146 2356) rotate(0)">
-<title>Num (1,0): Semicolon</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">;</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="4" transform="translate(226 2308) rotate(0)">
-<title>Num (1,1): 4</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">4</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="5" transform="translate(306 2284) rotate(0)">
-<title>Num (1,2): 5</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">5</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="6" transform="translate(386 2310) rotate(0)">
-<title>Num (1,3): 6</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">6</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="Equal" transform="translate(466 2320) rotate(0)">
-<title>Num (1,4): Equal</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">=</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 2320) rotate(0)">
-<title>Num (1,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 2310) rotate(0)">
-<title>Num (1,6): RShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">R Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 2284) rotate(0)">
-<title>Num (1,7): RCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 2308) rotate(0)">
-<title>Num (1,8): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 2356) rotate(0)">
-<title>Num (1,9): RGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R GUI</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="Grave" transform="translate(146 2428) rotate(0)">
-<title>Num (2,0): Grave</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">`</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="1" transform="translate(226 2380) rotate(0)">
-<title>Num (2,1): 1</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">1</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="2" transform="translate(306 2356) rotate(0)">
-<title>Num (2,2): 2</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">2</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="3" transform="translate(386 2382) rotate(0)">
-<title>Num (2,3): 3</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">3</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="Backslash" transform="translate(466 2392) rotate(0)">
-<title>Num (2,4): Backslash</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">\</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 2392) rotate(0)">
-<title>Num (2,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 2382) rotate(0)">
-<title>Num (2,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 2356) rotate(0)">
-<title>Num (2,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 2380) rotate(0)">
-<title>Num (2,8): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 2428) rotate(0)">
-<title>Num (2,9): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="Dot" transform="translate(387 2455) rotate(0)">
-<title>Num (3,2): Dot</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">.</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="0" transform="translate(480 2467) rotate(15)">
-<title>Num (3,3): 0</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">0</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="Minus" transform="translate(561 2502) rotate(30)">
-<title>Num (3,4): Minus</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">-</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 2502) rotate(-30)">
-<title>Num (3,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 2467) rotate(-15)">
-<title>Num (3,6): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#c0e7d4;stroke:#124b41;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#124b41">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Bksp</text>
-<text class="sub" x="0" y="22" style="fill:#124b41">Num</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 2455) rotate(0)">
-<title>Num (3,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-</g>
-<g id="layer-5" data-layer="Sym">
-<rect x="60" y="2576" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="2592" width="300" height="38" rx="9" fill="#e0f2fa"/>
-<text class="heading" x="600" y="2619" style="fill:#005077">5 · Sym</text>
-<text class="caption dim" x="600" y="2652">Hold Enter thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="WM(LeftBracket,LShift)" transform="translate(146 2770) rotate(0)">
-<title>Sym (0,0): WM(LeftBracket,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">{</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="WM(7,LShift)" transform="translate(226 2722) rotate(0)">
-<title>Sym (0,1): WM(7,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">&amp;</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="WM(8,LShift)" transform="translate(306 2698) rotate(0)">
-<title>Sym (0,2): WM(8,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">*</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="WM(9,LShift)" transform="translate(386 2724) rotate(0)">
-<title>Sym (0,3): WM(9,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">(</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="WM(RightBracket,LShift)" transform="translate(466 2734) rotate(0)">
-<title>Sym (0,4): WM(RightBracket,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">}</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 2734) rotate(0)">
-<title>Sym (0,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 2724) rotate(0)">
-<title>Sym (0,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 2698) rotate(0)">
-<title>Sym (0,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 2722) rotate(0)">
-<title>Sym (0,8): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 2770) rotate(0)">
-<title>Sym (0,9): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="WM(Semicolon,LShift)" transform="translate(146 2842) rotate(0)">
-<title>Sym (1,0): WM(Semicolon,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">:</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="WM(4,LShift)" transform="translate(226 2794) rotate(0)">
-<title>Sym (1,1): WM(4,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">$</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="WM(5,LShift)" transform="translate(306 2770) rotate(0)">
-<title>Sym (1,2): WM(5,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">%</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="WM(6,LShift)" transform="translate(386 2796) rotate(0)">
-<title>Sym (1,3): WM(6,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">^</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="WM(Equal,LShift)" transform="translate(466 2806) rotate(0)">
-<title>Sym (1,4): WM(Equal,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">+</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 2806) rotate(0)">
-<title>Sym (1,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 2796) rotate(0)">
-<title>Sym (1,6): RShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">R Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 2770) rotate(0)">
-<title>Sym (1,7): RCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 2794) rotate(0)">
-<title>Sym (1,8): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 2842) rotate(0)">
-<title>Sym (1,9): RGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R GUI</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="WM(Grave,LShift)" transform="translate(146 2914) rotate(0)">
-<title>Sym (2,0): WM(Grave,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">~</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="WM(1,LShift)" transform="translate(226 2866) rotate(0)">
-<title>Sym (2,1): WM(1,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">!</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="WM(2,LShift)" transform="translate(306 2842) rotate(0)">
-<title>Sym (2,2): WM(2,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">@</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="WM(3,LShift)" transform="translate(386 2868) rotate(0)">
-<title>Sym (2,3): WM(3,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">#</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="WM(Backslash,LShift)" transform="translate(466 2878) rotate(0)">
-<title>Sym (2,4): WM(Backslash,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">|</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 2878) rotate(0)">
-<title>Sym (2,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 2868) rotate(0)">
-<title>Sym (2,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 2842) rotate(0)">
-<title>Sym (2,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 2866) rotate(0)">
-<title>Sym (2,8): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 2914) rotate(0)">
-<title>Sym (2,9): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="WM(9,LShift)" transform="translate(387 2941) rotate(0)">
-<title>Sym (3,2): WM(9,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">(</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="WM(0,LShift)" transform="translate(480 2953) rotate(15)">
-<title>Sym (3,3): WM(0,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">)</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="WM(Minus,LShift)" transform="translate(561 2988) rotate(30)">
-<title>Sym (3,4): WM(Minus,LShift)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">_</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 2988) rotate(-30)">
-<title>Sym (3,5): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f2fa;stroke:#005077;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#005077">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Enter</text>
-<text class="sub" x="0" y="22" style="fill:#005077">Sym</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 2953) rotate(-15)">
-<title>Sym (3,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 2941) rotate(0)">
-<title>Sym (3,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-</g>
-<g id="layer-6" data-layer="Fun">
-<rect x="60" y="3062" width="1080" height="464" rx="18" fill="#ffffff" stroke="#9f9f9f"/>
-<rect x="450" y="3078" width="300" height="38" rx="9" fill="#ffe8e8"/>
-<text class="heading" x="600" y="3105" style="fill:#7f0000">6 · Fun</text>
-<text class="caption dim" x="600" y="3138">Hold Del thumb</text>
-<g class="binding" data-row="0" data-col="0" data-action="F12" transform="translate(146 3256) rotate(0)">
-<title>Fun (0,0): F12</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F12</text>
-</g>
-<g class="binding" data-row="0" data-col="1" data-action="F7" transform="translate(226 3208) rotate(0)">
-<title>Fun (0,1): F7</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F7</text>
-</g>
-<g class="binding" data-row="0" data-col="2" data-action="F8" transform="translate(306 3184) rotate(0)">
-<title>Fun (0,2): F8</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F8</text>
-</g>
-<g class="binding" data-row="0" data-col="3" data-action="F9" transform="translate(386 3210) rotate(0)">
-<title>Fun (0,3): F9</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F9</text>
-</g>
-<g class="binding" data-row="0" data-col="4" data-action="PrintScreen" transform="translate(466 3220) rotate(0)">
-<title>Fun (0,4): PrintScreen</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">Prt Scr</text>
-</g>
-<g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 3220) rotate(0)">
-<title>Fun (0,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 3210) rotate(0)">
-<title>Fun (0,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 3184) rotate(0)">
-<title>Fun (0,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 3208) rotate(0)">
-<title>Fun (0,8): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 3256) rotate(0)">
-<title>Fun (0,9): TD(0)</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7"/>
-<text class="main" x="0" y="1" style="font-size:21.0px">Boot</text>
-<text class="sub" x="0" y="22" style="fill:#63192a">2× tap</text>
-</g>
-<g class="binding" data-row="1" data-col="0" data-action="F11" transform="translate(146 3328) rotate(0)">
-<title>Fun (1,0): F11</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F11</text>
-</g>
-<g class="binding" data-row="1" data-col="1" data-action="F4" transform="translate(226 3280) rotate(0)">
-<title>Fun (1,1): F4</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F4</text>
-</g>
-<g class="binding" data-row="1" data-col="2" data-action="F5" transform="translate(306 3256) rotate(0)">
-<title>Fun (1,2): F5</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F5</text>
-</g>
-<g class="binding" data-row="1" data-col="3" data-action="F6" transform="translate(386 3282) rotate(0)">
-<title>Fun (1,3): F6</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F6</text>
-</g>
-<g class="binding" data-row="1" data-col="4" data-action="ScrollLock" transform="translate(466 3292) rotate(0)">
-<title>Fun (1,4): ScrollLock</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Scr Lk</text>
-</g>
-<g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 3292) rotate(0)">
-<title>Fun (1,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 3282) rotate(0)">
-<title>Fun (1,6): RShift</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:15.7px">R Shift</text>
-</g>
-<g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 3256) rotate(0)">
-<title>Fun (1,7): RCtrl</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
-</g>
-<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 3280) rotate(0)">
-<title>Fun (1,8): LAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
-</g>
-<g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 3328) rotate(0)">
-<title>Fun (1,9): RGui</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R GUI</text>
-</g>
-<g class="binding" data-row="2" data-col="0" data-action="F10" transform="translate(146 3400) rotate(0)">
-<title>Fun (2,0): F10</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F10</text>
-</g>
-<g class="binding" data-row="2" data-col="1" data-action="F1" transform="translate(226 3352) rotate(0)">
-<title>Fun (2,1): F1</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F1</text>
-</g>
-<g class="binding" data-row="2" data-col="2" data-action="F2" transform="translate(306 3328) rotate(0)">
-<title>Fun (2,2): F2</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F2</text>
-</g>
-<g class="binding" data-row="2" data-col="3" data-action="F3" transform="translate(386 3354) rotate(0)">
-<title>Fun (2,3): F3</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">F3</text>
-</g>
-<g class="binding" data-row="2" data-col="4" data-action="Pause" transform="translate(466 3364) rotate(0)">
-<title>Fun (2,4): Pause</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Pause</text>
-</g>
-<g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 3364) rotate(0)">
-<title>Fun (2,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 3354) rotate(0)">
-<title>Fun (2,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 3328) rotate(0)">
-<title>Fun (2,7): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 3352) rotate(0)">
-<title>Fun (2,8): RAlt</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
-</g>
-<g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 3400) rotate(0)">
-<title>Fun (2,9): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="2" data-action="Application" transform="translate(387 3427) rotate(0)">
-<title>Fun (3,2): Application</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Menu</text>
-</g>
-<g class="binding" data-row="3" data-col="3" data-action="Space" transform="translate(480 3439) rotate(15)">
-<title>Fun (3,3): Space</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Space</text>
-</g>
-<g class="binding" data-row="3" data-col="4" data-action="Tab" transform="translate(561 3474) rotate(30)">
-<title>Fun (3,4): Tab</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">Tab</text>
-</g>
-<g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 3474) rotate(-30)">
-<title>Fun (3,5): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 3439) rotate(-15)">
-<title>Fun (3,6): No</title>
-<rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">—</text>
-</g>
-<g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 3427) rotate(0)">
-<title>Fun (3,7): No; held selector from Base</title>
-<rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ffe8e8;stroke:#7f0000;stroke-width:1.7"/>
-<text class="flag" x="0" y="-18" style="fill:#7f0000">HELD</text>
-<text class="main" x="0" y="1" style="font-size:21.0px">Del</text>
-<text class="sub" x="0" y="22" style="fill:#7f0000">Fun</text>
-</g>
-</g>
-<text class="legend" x="600" y="3560">Boot: double-tap the same-hand top-row pinkie while holding a layer thumb. Redo uses macro 0.</text>
-<text class="caption dim" x="600" y="3590">Num / Sym / Fun: right thumb, left-hand actions. Nav / Mouse / Media: left thumb, right-hand actions.</text>
-<text class="caption dim" x="600" y="3626">HELD marks the selector, not a new binding. Small chord labels show modifiers pressed with the key.</text>
-<text class="caption dim" x="600" y="3658">Source: keyboard.toml · schematic placement · Modus Operandi palette</text>
+svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}</style>
+  <rect x="0" y="0" width="612" height="792" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0.5" />
+  <text x="306" y="37" font-size="17" fill="#000000" font-weight="700" text-anchor="middle">REMAKE Miryoku · layer guide</text>
+  <text x="306" y="51" font-size="7.5" fill="#595959" font-weight="400" text-anchor="middle">Colemak Mod-DH · tap the large legend, hold the colored legend · AltGr is separate from Alt</text>
+  <g id="layer-0" data-layer="Base">
+    <rect x="124" y="56" width="364" height="153" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="124" y="56" width="364" height="19" rx="5" fill="#f8f0d0" stroke="#f8f0d0" stroke-width="0.5" />
+    <text x="306" y="69" font-size="10" fill="#624416" font-weight="700" text-anchor="middle">BASE · start here</text>
+    <svg x="129" y="79" width="354" height="126" viewBox="100 230 1040 380" aria-label="Base complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="Q" transform="translate(146 340) rotate(0)">
+        <title>Base (0,0): Q</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">Q</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="W" transform="translate(226 292) rotate(0)">
+        <title>Base (0,1): W</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">W</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="F" transform="translate(306 268) rotate(0)">
+        <title>Base (0,2): F</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="P" transform="translate(386 294) rotate(0)">
+        <title>Base (0,3): P</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">P</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="B" transform="translate(466 304) rotate(0)">
+        <title>Base (0,4): B</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">B</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="J" transform="translate(766 304) rotate(0)">
+        <title>Base (0,5): J</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">J</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="L" transform="translate(846 294) rotate(0)">
+        <title>Base (0,6): L</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">L</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="U" transform="translate(926 268) rotate(0)">
+        <title>Base (0,7): U</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">U</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="Y" transform="translate(1006 292) rotate(0)">
+        <title>Base (0,8): Y</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">Y</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="Quote" transform="translate(1086 340) rotate(0)">
+        <title>Base (0,9): Quote</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">'</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="MT(A,LGui)" transform="translate(146 412) rotate(0)">
+        <title>Base (1,0): MT(A,LGui)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">A</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">L GUI</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="MT(R,LAlt)" transform="translate(226 364) rotate(0)">
+        <title>Base (1,1): MT(R,LAlt)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">R</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="MT(S,LCtrl)" transform="translate(306 340) rotate(0)">
+        <title>Base (1,2): MT(S,LCtrl)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">S</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">L Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="MT(T,LShift)" transform="translate(386 366) rotate(0)">
+        <title>Base (1,3): MT(T,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">T</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">L Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="G" transform="translate(466 376) rotate(0)">
+        <title>Base (1,4): G</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">G</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="M" transform="translate(766 376) rotate(0)">
+        <title>Base (1,5): M</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">M</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="MT(N,RShift)" transform="translate(846 366) rotate(0)">
+        <title>Base (1,6): MT(N,RShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">N</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">R Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="MT(E,RCtrl)" transform="translate(926 340) rotate(0)">
+        <title>Base (1,7): MT(E,RCtrl)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">E</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">R Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="MT(I,LAlt)" transform="translate(1006 364) rotate(0)">
+        <title>Base (1,8): MT(I,LAlt)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">I</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="MT(O,RGui)" transform="translate(1086 412) rotate(0)">
+        <title>Base (1,9): MT(O,RGui)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">O</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">R GUI</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="Z" transform="translate(146 484) rotate(0)">
+        <title>Base (2,0): Z</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">Z</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="MT(X,RAlt)" transform="translate(226 436) rotate(0)">
+        <title>Base (2,1): MT(X,RAlt)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">X</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="C" transform="translate(306 412) rotate(0)">
+        <title>Base (2,2): C</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">C</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="D" transform="translate(386 438) rotate(0)">
+        <title>Base (2,3): D</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">D</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="V" transform="translate(466 448) rotate(0)">
+        <title>Base (2,4): V</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">V</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="K" transform="translate(766 448) rotate(0)">
+        <title>Base (2,5): K</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">K</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="H" transform="translate(846 438) rotate(0)">
+        <title>Base (2,6): H</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">H</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="Comma" transform="translate(926 412) rotate(0)">
+        <title>Base (2,7): Comma</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">,</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="MT(Dot,RAlt)" transform="translate(1006 436) rotate(0)">
+        <title>Base (2,8): MT(Dot,RAlt)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">.</text>
+        <text class="sub" x="0" y="22" style="fill:#624416;font-size:18.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="Slash" transform="translate(1086 484) rotate(0)">
+        <title>Base (2,9): Slash</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">/</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="LT(3,Escape,THUMB)" transform="translate(387 511) rotate(0)">
+        <title>Base (3,2): LT(3,Escape,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8e6f5;stroke:#721045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">Esc</text>
+        <text class="sub" x="0" y="22" style="fill:#721045;font-size:18.00px">Media</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="LT(1,Space,THUMB)" transform="translate(480 523) rotate(15)">
+        <title>Base (3,3): LT(1,Space,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:18.92px">Space</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:18.00px">Nav</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="LT(2,Tab,THUMB)" transform="translate(561 558) rotate(30)">
+        <title>Base (3,4): LT(2,Tab,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">Tab</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">Mouse</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="LT(5,Enter,THUMB)" transform="translate(671 558) rotate(-30)">
+        <title>Base (3,5): LT(5,Enter,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f2fa;stroke:#005077;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:21.02px">Enter</text>
+        <text class="sub" x="0" y="22" style="fill:#005077;font-size:18.00px">Sym</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="LT(4,Backspace,THUMB)" transform="translate(752 523) rotate(-15)">
+        <title>Base (3,6): LT(4,Backspace,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#c0e7d4;stroke:#124b41;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:23.37px">Bksp</text>
+        <text class="sub" x="0" y="22" style="fill:#124b41;font-size:18.00px">Num</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="LT(6,Delete,THUMB)" transform="translate(845 511) rotate(0)">
+        <title>Base (3,7): LT(6,Delete,THUMB)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ffe8e8;stroke:#7f0000;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">Del</text>
+        <text class="sub" x="0" y="22" style="fill:#7f0000;font-size:18.00px">Fun</text>
+      </g>
+    </svg>
+  </g>
+  <path d="M 261 212 V 222 H 160 V 229" fill="none" stroke="#9f9f9f" stroke-width="0.7" />
+  <text x="160" y="242" font-size="9.5" fill="#000000" font-weight="700" text-anchor="middle">HOLD A LEFT THUMB</text>
+  <text x="160" y="253" font-size="6.5" fill="#595959" font-weight="400" text-anchor="middle">The right hand performs the main actions</text>
+  <path d="M 351 212 V 222 H 452 V 229" fill="none" stroke="#9f9f9f" stroke-width="0.7" />
+  <text x="452" y="242" font-size="9.5" fill="#000000" font-weight="700" text-anchor="middle">HOLD A RIGHT THUMB</text>
+  <text x="452" y="253" font-size="6.5" fill="#595959" font-weight="400" text-anchor="middle">The left hand performs the main actions</text>
+  <g id="layer-1" data-layer="Nav">
+    <rect x="24" y="264" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="24" y="264" width="272" height="20" rx="5" fill="#e0f6e0" stroke="#e0f6e0" stroke-width="0.5" />
+    <text x="33" y="278" font-size="11" fill="#2a5045" font-weight="700" text-anchor="start">Nav</text>
+    <text x="287" y="277" font-size="7" fill="#2a5045" font-weight="500" text-anchor="end">HOLD Space · home thumb</text>
+    <svg x="29" y="288" width="262" height="114" viewBox="100 230 1040 380" aria-label="Nav complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 340) rotate(0)">
+        <title>Nav (0,0): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 292) rotate(0)">
+        <title>Nav (0,1): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 268) rotate(0)">
+        <title>Nav (0,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 294) rotate(0)">
+        <title>Nav (0,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 304) rotate(0)">
+        <title>Nav (0,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 304) rotate(0)">
+        <title>Nav (0,5): Macro(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:22.45px">Redo</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:15.64px">macro 0</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="WM(Insert,LShift)" transform="translate(846 294) rotate(0)">
+        <title>Nav (0,6): WM(Insert,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:20.43px">Paste</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:10.70px">Shift+Insert</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="WM(Insert,LCtrl)" transform="translate(926 268) rotate(0)">
+        <title>Nav (0,7): WM(Insert,LCtrl)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:22.95px">Copy</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:11.67px">Ctrl+Insert</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="WM(Delete,LShift)" transform="translate(1006 292) rotate(0)">
+        <title>Nav (0,8): WM(Delete,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">Cut</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:13.41px">Shift+Del</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="Undo" transform="translate(1086 340) rotate(0)">
+        <title>Nav (0,9): Undo</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:21.87px">Undo</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 412) rotate(0)">
+        <title>Nav (1,0): LGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.40px">L GUI</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 364) rotate(0)">
+        <title>Nav (1,1): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 340) rotate(0)">
+        <title>Nav (1,2): LCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.10px">L Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 366) rotate(0)">
+        <title>Nav (1,3): LShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:17.42px">L Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 376) rotate(0)">
+        <title>Nav (1,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="CapsWordToggle" transform="translate(766 376) rotate(0)">
+        <title>Nav (1,5): CapsWordToggle</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="-2" style="font-size:23.53px">Caps</text>
+        <text class="main" x="0" y="23" style="font-size:21.60px">Word</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="Left" transform="translate(846 366) rotate(0)">
+        <title>Nav (1,6): Left</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">←</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="Down" transform="translate(926 340) rotate(0)">
+        <title>Nav (1,7): Down</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">↓</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="Up" transform="translate(1006 364) rotate(0)">
+        <title>Nav (1,8): Up</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">↑</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="Right" transform="translate(1086 412) rotate(0)">
+        <title>Nav (1,9): Right</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">→</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 484) rotate(0)">
+        <title>Nav (2,0): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+        <title>Nav (2,1): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
+        <title>Nav (2,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 438) rotate(0)">
+        <title>Nav (2,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 448) rotate(0)">
+        <title>Nav (2,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="Insert" transform="translate(766 448) rotate(0)">
+        <title>Nav (2,5): Insert</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:19.23px">Insert</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="Home" transform="translate(846 438) rotate(0)">
+        <title>Nav (2,6): Home</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:19.73px">Home</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="PageDown" transform="translate(926 412) rotate(0)">
+        <title>Nav (2,7): PageDown</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:19.17px">Pg Dn</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="PageUp" transform="translate(1006 436) rotate(0)">
+        <title>Nav (2,8): PageUp</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:19.25px">Pg Up</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="End" transform="translate(1086 484) rotate(0)">
+        <title>Nav (2,9): End</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">End</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 511) rotate(0)">
+        <title>Nav (3,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 523) rotate(15)">
+        <title>Nav (3,3): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f6e0;stroke:#2a5045;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#2a5045;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:18.92px">Space</text>
+        <text class="sub" x="0" y="22" style="fill:#2a5045;font-size:18.00px">Nav</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 558) rotate(30)">
+        <title>Nav (3,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="Enter" transform="translate(671 558) rotate(-30)">
+        <title>Nav (3,5): Enter</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:21.02px">Enter</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="Backspace" transform="translate(752 523) rotate(-15)">
+        <title>Nav (3,6): Backspace</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:23.37px">Bksp</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="Delete" transform="translate(845 511) rotate(0)">
+        <title>Nav (3,7): Delete</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">Del</text>
+      </g>
+    </svg>
+  </g>
+  <g id="layer-4" data-layer="Num">
+    <rect x="316" y="264" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="316" y="264" width="272" height="20" rx="5" fill="#c0e7d4" stroke="#c0e7d4" stroke-width="0.5" />
+    <text x="325" y="278" font-size="11" fill="#124b41" font-weight="700" text-anchor="start">Num</text>
+    <text x="579" y="277" font-size="7" fill="#124b41" font-weight="500" text-anchor="end">HOLD Bksp · home thumb</text>
+    <svg x="321" y="288" width="262" height="114" viewBox="100 230 1040 380" aria-label="Num complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="LeftBracket" transform="translate(146 340) rotate(0)">
+        <title>Num (0,0): LeftBracket</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">[</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="7" transform="translate(226 292) rotate(0)">
+        <title>Num (0,1): 7</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">7</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="8" transform="translate(306 268) rotate(0)">
+        <title>Num (0,2): 8</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">8</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="9" transform="translate(386 294) rotate(0)">
+        <title>Num (0,3): 9</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">9</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="RightBracket" transform="translate(466 304) rotate(0)">
+        <title>Num (0,4): RightBracket</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">]</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 304) rotate(0)">
+        <title>Num (0,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 294) rotate(0)">
+        <title>Num (0,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 268) rotate(0)">
+        <title>Num (0,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 292) rotate(0)">
+        <title>Num (0,8): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 340) rotate(0)">
+        <title>Num (0,9): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="Semicolon" transform="translate(146 412) rotate(0)">
+        <title>Num (1,0): Semicolon</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">;</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="4" transform="translate(226 364) rotate(0)">
+        <title>Num (1,1): 4</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">4</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="5" transform="translate(306 340) rotate(0)">
+        <title>Num (1,2): 5</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">5</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="6" transform="translate(386 366) rotate(0)">
+        <title>Num (1,3): 6</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">6</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="Equal" transform="translate(466 376) rotate(0)">
+        <title>Num (1,4): Equal</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">=</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 376) rotate(0)">
+        <title>Num (1,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 366) rotate(0)">
+        <title>Num (1,6): RShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:16.82px">R Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 340) rotate(0)">
+        <title>Num (1,7): RCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.22px">R Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+        <title>Num (1,8): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 412) rotate(0)">
+        <title>Num (1,9): RGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.49px">R GUI</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="Grave" transform="translate(146 484) rotate(0)">
+        <title>Num (2,0): Grave</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">`</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="1" transform="translate(226 436) rotate(0)">
+        <title>Num (2,1): 1</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">1</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="2" transform="translate(306 412) rotate(0)">
+        <title>Num (2,2): 2</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">2</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="3" transform="translate(386 438) rotate(0)">
+        <title>Num (2,3): 3</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">3</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="Backslash" transform="translate(466 448) rotate(0)">
+        <title>Num (2,4): Backslash</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">\</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 448) rotate(0)">
+        <title>Num (2,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 438) rotate(0)">
+        <title>Num (2,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 412) rotate(0)">
+        <title>Num (2,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+        <title>Num (2,8): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
+        <title>Num (2,9): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="Dot" transform="translate(387 511) rotate(0)">
+        <title>Num (3,2): Dot</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">.</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="0" transform="translate(480 523) rotate(15)">
+        <title>Num (3,3): 0</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">0</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="Minus" transform="translate(561 558) rotate(30)">
+        <title>Num (3,4): Minus</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">-</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 558) rotate(-30)">
+        <title>Num (3,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 523) rotate(-15)">
+        <title>Num (3,6): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#c0e7d4;stroke:#124b41;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#124b41;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:23.37px">Bksp</text>
+        <text class="sub" x="0" y="22" style="fill:#124b41;font-size:18.00px">Num</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 511) rotate(0)">
+        <title>Num (3,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+    </svg>
+  </g>
+  <g id="layer-2" data-layer="Mouse">
+    <rect x="24" y="418" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="24" y="418" width="272" height="20" rx="5" fill="#ecedff" stroke="#ecedff" stroke-width="0.5" />
+    <text x="33" y="432" font-size="11" fill="#003497" font-weight="700" text-anchor="start">Mouse</text>
+    <text x="287" y="431" font-size="7" fill="#003497" font-weight="500" text-anchor="end">HOLD Tab · inner thumb</text>
+    <svg x="29" y="442" width="262" height="114" viewBox="100 230 1040 380" aria-label="Mouse complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 340) rotate(0)">
+        <title>Mouse (0,0): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 292) rotate(0)">
+        <title>Mouse (0,1): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 268) rotate(0)">
+        <title>Mouse (0,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 294) rotate(0)">
+        <title>Mouse (0,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 304) rotate(0)">
+        <title>Mouse (0,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 304) rotate(0)">
+        <title>Mouse (0,5): Macro(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:22.45px">Redo</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:15.64px">macro 0</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="WM(Insert,LShift)" transform="translate(846 294) rotate(0)">
+        <title>Mouse (0,6): WM(Insert,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:20.43px">Paste</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:10.70px">Shift+Insert</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="WM(Insert,LCtrl)" transform="translate(926 268) rotate(0)">
+        <title>Mouse (0,7): WM(Insert,LCtrl)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:22.95px">Copy</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:11.67px">Ctrl+Insert</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="WM(Delete,LShift)" transform="translate(1006 292) rotate(0)">
+        <title>Mouse (0,8): WM(Delete,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">Cut</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:13.41px">Shift+Del</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="Undo" transform="translate(1086 340) rotate(0)">
+        <title>Mouse (0,9): Undo</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:21.87px">Undo</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 412) rotate(0)">
+        <title>Mouse (1,0): LGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.40px">L GUI</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 364) rotate(0)">
+        <title>Mouse (1,1): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 340) rotate(0)">
+        <title>Mouse (1,2): LCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.10px">L Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 366) rotate(0)">
+        <title>Mouse (1,3): LShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:17.42px">L Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 376) rotate(0)">
+        <title>Mouse (1,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 376) rotate(0)">
+        <title>Mouse (1,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="MouseLeft" transform="translate(846 366) rotate(0)">
+        <title>Mouse (1,6): MouseLeft</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">←</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">mouse</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="MouseDown" transform="translate(926 340) rotate(0)">
+        <title>Mouse (1,7): MouseDown</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">↓</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">mouse</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="MouseUp" transform="translate(1006 364) rotate(0)">
+        <title>Mouse (1,8): MouseUp</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">↑</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">mouse</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="MouseRight" transform="translate(1086 412) rotate(0)">
+        <title>Mouse (1,9): MouseRight</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">→</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">mouse</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 484) rotate(0)">
+        <title>Mouse (2,0): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+        <title>Mouse (2,1): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
+        <title>Mouse (2,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 438) rotate(0)">
+        <title>Mouse (2,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 448) rotate(0)">
+        <title>Mouse (2,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 448) rotate(0)">
+        <title>Mouse (2,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="MouseWheelLeft" transform="translate(846 438) rotate(0)">
+        <title>Mouse (2,6): MouseWheelLeft</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">←</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">scroll</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="MouseWheelDown" transform="translate(926 412) rotate(0)">
+        <title>Mouse (2,7): MouseWheelDown</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">↓</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">scroll</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="MouseWheelUp" transform="translate(1006 436) rotate(0)">
+        <title>Mouse (2,8): MouseWheelUp</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">↑</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">scroll</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="MouseWheelRight" transform="translate(1086 484) rotate(0)">
+        <title>Mouse (2,9): MouseWheelRight</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:28.00px">→</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">scroll</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 511) rotate(0)">
+        <title>Mouse (3,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 523) rotate(15)">
+        <title>Mouse (3,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 558) rotate(30)">
+        <title>Mouse (3,4): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#003497;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:28.00px">Tab</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">Mouse</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="MouseBtn2" transform="translate(671 558) rotate(-30)">
+        <title>Mouse (3,5): MouseBtn2</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:10.84px">Right click</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="MouseBtn1" transform="translate(752 523) rotate(-15)">
+        <title>Mouse (3,6): MouseBtn1</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:12.52px">Left click</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="MouseBtn3" transform="translate(845 511) rotate(0)">
+        <title>Mouse (3,7): MouseBtn3</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:9.59px">Middle click</text>
+      </g>
+    </svg>
+  </g>
+  <g id="layer-5" data-layer="Sym">
+    <rect x="316" y="418" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="316" y="418" width="272" height="20" rx="5" fill="#e0f2fa" stroke="#e0f2fa" stroke-width="0.5" />
+    <text x="325" y="432" font-size="11" fill="#005077" font-weight="700" text-anchor="start">Sym</text>
+    <text x="579" y="431" font-size="7" fill="#005077" font-weight="500" text-anchor="end">HOLD Enter · inner thumb</text>
+    <svg x="321" y="442" width="262" height="114" viewBox="100 230 1040 380" aria-label="Sym complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="WM(LeftBracket,LShift)" transform="translate(146 340) rotate(0)">
+        <title>Sym (0,0): WM(LeftBracket,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">{</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="WM(7,LShift)" transform="translate(226 292) rotate(0)">
+        <title>Sym (0,1): WM(7,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">&amp;</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="WM(8,LShift)" transform="translate(306 268) rotate(0)">
+        <title>Sym (0,2): WM(8,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">*</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="WM(9,LShift)" transform="translate(386 294) rotate(0)">
+        <title>Sym (0,3): WM(9,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">(</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="WM(RightBracket,LShift)" transform="translate(466 304) rotate(0)">
+        <title>Sym (0,4): WM(RightBracket,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">}</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 304) rotate(0)">
+        <title>Sym (0,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 294) rotate(0)">
+        <title>Sym (0,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 268) rotate(0)">
+        <title>Sym (0,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 292) rotate(0)">
+        <title>Sym (0,8): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 340) rotate(0)">
+        <title>Sym (0,9): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="WM(Semicolon,LShift)" transform="translate(146 412) rotate(0)">
+        <title>Sym (1,0): WM(Semicolon,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">:</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="WM(4,LShift)" transform="translate(226 364) rotate(0)">
+        <title>Sym (1,1): WM(4,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">$</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="WM(5,LShift)" transform="translate(306 340) rotate(0)">
+        <title>Sym (1,2): WM(5,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">%</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="WM(6,LShift)" transform="translate(386 366) rotate(0)">
+        <title>Sym (1,3): WM(6,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">^</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="WM(Equal,LShift)" transform="translate(466 376) rotate(0)">
+        <title>Sym (1,4): WM(Equal,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">+</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 376) rotate(0)">
+        <title>Sym (1,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 366) rotate(0)">
+        <title>Sym (1,6): RShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:16.82px">R Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 340) rotate(0)">
+        <title>Sym (1,7): RCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.22px">R Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+        <title>Sym (1,8): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 412) rotate(0)">
+        <title>Sym (1,9): RGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.49px">R GUI</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="WM(Grave,LShift)" transform="translate(146 484) rotate(0)">
+        <title>Sym (2,0): WM(Grave,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">~</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="WM(1,LShift)" transform="translate(226 436) rotate(0)">
+        <title>Sym (2,1): WM(1,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">!</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="WM(2,LShift)" transform="translate(306 412) rotate(0)">
+        <title>Sym (2,2): WM(2,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">@</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="WM(3,LShift)" transform="translate(386 438) rotate(0)">
+        <title>Sym (2,3): WM(3,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">#</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="WM(Backslash,LShift)" transform="translate(466 448) rotate(0)">
+        <title>Sym (2,4): WM(Backslash,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">|</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 448) rotate(0)">
+        <title>Sym (2,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 438) rotate(0)">
+        <title>Sym (2,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 412) rotate(0)">
+        <title>Sym (2,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+        <title>Sym (2,8): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
+        <title>Sym (2,9): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="WM(9,LShift)" transform="translate(387 511) rotate(0)">
+        <title>Sym (3,2): WM(9,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">(</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="WM(0,LShift)" transform="translate(480 523) rotate(15)">
+        <title>Sym (3,3): WM(0,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">)</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="WM(Minus,LShift)" transform="translate(561 558) rotate(30)">
+        <title>Sym (3,4): WM(Minus,LShift)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">_</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 558) rotate(-30)">
+        <title>Sym (3,5): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#e0f2fa;stroke:#005077;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#005077;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:21.02px">Enter</text>
+        <text class="sub" x="0" y="22" style="fill:#005077;font-size:18.00px">Sym</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 523) rotate(-15)">
+        <title>Sym (3,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 511) rotate(0)">
+        <title>Sym (3,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+    </svg>
+  </g>
+  <g id="layer-3" data-layer="Media">
+    <rect x="24" y="572" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="24" y="572" width="272" height="20" rx="5" fill="#f8e6f5" stroke="#f8e6f5" stroke-width="0.5" />
+    <text x="33" y="586" font-size="11" fill="#721045" font-weight="700" text-anchor="start">Media</text>
+    <text x="287" y="585" font-size="7" fill="#721045" font-weight="500" text-anchor="end">HOLD Esc · outer thumb</text>
+    <svg x="29" y="596" width="262" height="114" viewBox="100 230 1040 380" aria-label="Media complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="TD(0)" transform="translate(146 340) rotate(0)">
+        <title>Media (0,0): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="No" transform="translate(226 292) rotate(0)">
+        <title>Media (0,1): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="No" transform="translate(306 268) rotate(0)">
+        <title>Media (0,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="No" transform="translate(386 294) rotate(0)">
+        <title>Media (0,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="No" transform="translate(466 304) rotate(0)">
+        <title>Media (0,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 304) rotate(0)">
+        <title>Media (0,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 294) rotate(0)">
+        <title>Media (0,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 268) rotate(0)">
+        <title>Media (0,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 292) rotate(0)">
+        <title>Media (0,8): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="No" transform="translate(1086 340) rotate(0)">
+        <title>Media (0,9): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="LGui" transform="translate(146 412) rotate(0)">
+        <title>Media (1,0): LGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.40px">L GUI</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="LAlt" transform="translate(226 364) rotate(0)">
+        <title>Media (1,1): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="LCtrl" transform="translate(306 340) rotate(0)">
+        <title>Media (1,2): LCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:21.10px">L Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="LShift" transform="translate(386 366) rotate(0)">
+        <title>Media (1,3): LShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:17.42px">L Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="No" transform="translate(466 376) rotate(0)">
+        <title>Media (1,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 376) rotate(0)">
+        <title>Media (1,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="MediaPrevTrack" transform="translate(846 366) rotate(0)">
+        <title>Media (1,6): MediaPrevTrack</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:13.08px">Previous</text>
+        <text class="sub" x="0" y="22" style="fill:#721045;font-size:18.00px">track</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="AudioVolDown" transform="translate(926 340) rotate(0)">
+        <title>Media (1,7): AudioVolDown</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:21.80px">Vol −</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="AudioVolUp" transform="translate(1006 364) rotate(0)">
+        <title>Media (1,8): AudioVolUp</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:21.80px">Vol +</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="MediaNextTrack" transform="translate(1086 412) rotate(0)">
+        <title>Media (1,9): MediaNextTrack</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:24.26px">Next</text>
+        <text class="sub" x="0" y="22" style="fill:#721045;font-size:18.00px">track</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="No" transform="translate(146 484) rotate(0)">
+        <title>Media (2,0): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+        <title>Media (2,1): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
+        <title>Media (2,2): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="No" transform="translate(386 438) rotate(0)">
+        <title>Media (2,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="No" transform="translate(466 448) rotate(0)">
+        <title>Media (2,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="User7" transform="translate(766 448) rotate(0)">
+        <title>Media (2,5): User7</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:11.77px">USB / BLE</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">toggle</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="User0" transform="translate(846 438) rotate(0)">
+        <title>Media (2,6): User0</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:25.72px">BT 0</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">profile</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="User1" transform="translate(926 412) rotate(0)">
+        <title>Media (2,7): User1</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:25.72px">BT 1</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">profile</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="User2" transform="translate(1006 436) rotate(0)">
+        <title>Media (2,8): User2</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:25.72px">BT 2</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">profile</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="User3" transform="translate(1086 484) rotate(0)">
+        <title>Media (2,9): User3</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:25.72px">BT 3</text>
+        <text class="sub" x="0" y="22" style="fill:#003497;font-size:18.00px">profile</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="No" transform="translate(387 511) rotate(0)">
+        <title>Media (3,2): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8e6f5;stroke:#721045;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#721045;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:28.00px">Esc</text>
+        <text class="sub" x="0" y="22" style="fill:#721045;font-size:18.00px">Media</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="No" transform="translate(480 523) rotate(15)">
+        <title>Media (3,3): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="No" transform="translate(561 558) rotate(30)">
+        <title>Media (3,4): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="MediaStop" transform="translate(671 558) rotate(-30)">
+        <title>Media (3,5): MediaStop</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="1" style="font-size:24.61px">Stop</text>
+        <text class="sub" x="0" y="22" style="fill:#721045;font-size:18.00px">media</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="MediaPlayPause" transform="translate(752 523) rotate(-15)">
+        <title>Media (3,6): MediaPlayPause</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:9.40px">Play / pause</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="AudioMute" transform="translate(845 511) rotate(0)">
+        <title>Media (3,7): AudioMute</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:22.35px">Mute</text>
+      </g>
+    </svg>
+  </g>
+  <g id="layer-6" data-layer="Fun">
+    <rect x="316" y="572" width="272" height="142" rx="5" fill="#ffffff" stroke="#9f9f9f" stroke-width="0.5" />
+    <rect x="316" y="572" width="272" height="20" rx="5" fill="#ffe8e8" stroke="#ffe8e8" stroke-width="0.5" />
+    <text x="325" y="586" font-size="11" fill="#7f0000" font-weight="700" text-anchor="start">Fun</text>
+    <text x="579" y="585" font-size="7" fill="#7f0000" font-weight="500" text-anchor="end">HOLD Del · outer thumb</text>
+    <svg x="321" y="596" width="262" height="114" viewBox="100 230 1040 380" aria-label="Fun complete physical keymap">
+      <g class="binding" data-row="0" data-col="0" data-action="F12" transform="translate(146 340) rotate(0)">
+        <title>Fun (0,0): F12</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F12</text>
+      </g>
+      <g class="binding" data-row="0" data-col="1" data-action="F7" transform="translate(226 292) rotate(0)">
+        <title>Fun (0,1): F7</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F7</text>
+      </g>
+      <g class="binding" data-row="0" data-col="2" data-action="F8" transform="translate(306 268) rotate(0)">
+        <title>Fun (0,2): F8</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F8</text>
+      </g>
+      <g class="binding" data-row="0" data-col="3" data-action="F9" transform="translate(386 294) rotate(0)">
+        <title>Fun (0,3): F9</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F9</text>
+      </g>
+      <g class="binding" data-row="0" data-col="4" data-action="PrintScreen" transform="translate(466 304) rotate(0)">
+        <title>Fun (0,4): PrintScreen</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:16.59px">Prt Scr</text>
+      </g>
+      <g class="binding" data-row="0" data-col="5" data-action="No" transform="translate(766 304) rotate(0)">
+        <title>Fun (0,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="6" data-action="No" transform="translate(846 294) rotate(0)">
+        <title>Fun (0,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="7" data-action="No" transform="translate(926 268) rotate(0)">
+        <title>Fun (0,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="8" data-action="No" transform="translate(1006 292) rotate(0)">
+        <title>Fun (0,8): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="0" data-col="9" data-action="TD(0)" transform="translate(1086 340) rotate(0)">
+        <title>Fun (0,9): TD(0)</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f1c8b5;stroke:#63192a;stroke-width:1.7" />
+        <text class="main" x="0" y="1" style="font-size:24.48px">Boot</text>
+        <text class="sub" x="0" y="22" style="fill:#63192a;font-size:18.00px">2× tap</text>
+      </g>
+      <g class="binding" data-row="1" data-col="0" data-action="F11" transform="translate(146 412) rotate(0)">
+        <title>Fun (1,0): F11</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F11</text>
+      </g>
+      <g class="binding" data-row="1" data-col="1" data-action="F4" transform="translate(226 364) rotate(0)">
+        <title>Fun (1,1): F4</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F4</text>
+      </g>
+      <g class="binding" data-row="1" data-col="2" data-action="F5" transform="translate(306 340) rotate(0)">
+        <title>Fun (1,2): F5</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F5</text>
+      </g>
+      <g class="binding" data-row="1" data-col="3" data-action="F6" transform="translate(386 366) rotate(0)">
+        <title>Fun (1,3): F6</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F6</text>
+      </g>
+      <g class="binding" data-row="1" data-col="4" data-action="ScrollLock" transform="translate(466 376) rotate(0)">
+        <title>Fun (1,4): ScrollLock</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:18.52px">Scr Lk</text>
+      </g>
+      <g class="binding" data-row="1" data-col="5" data-action="No" transform="translate(766 376) rotate(0)">
+        <title>Fun (1,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="1" data-col="6" data-action="RShift" transform="translate(846 366) rotate(0)">
+        <title>Fun (1,6): RShift</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:16.82px">R Shift</text>
+      </g>
+      <g class="binding" data-row="1" data-col="7" data-action="RCtrl" transform="translate(926 340) rotate(0)">
+        <title>Fun (1,7): RCtrl</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.22px">R Ctrl</text>
+      </g>
+      <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+        <title>Fun (1,8): LAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:24.81px">L Alt</text>
+      </g>
+      <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 412) rotate(0)">
+        <title>Fun (1,9): RGui</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:20.49px">R GUI</text>
+      </g>
+      <g class="binding" data-row="2" data-col="0" data-action="F10" transform="translate(146 484) rotate(0)">
+        <title>Fun (2,0): F10</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F10</text>
+      </g>
+      <g class="binding" data-row="2" data-col="1" data-action="F1" transform="translate(226 436) rotate(0)">
+        <title>Fun (2,1): F1</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F1</text>
+      </g>
+      <g class="binding" data-row="2" data-col="2" data-action="F2" transform="translate(306 412) rotate(0)">
+        <title>Fun (2,2): F2</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F2</text>
+      </g>
+      <g class="binding" data-row="2" data-col="3" data-action="F3" transform="translate(386 438) rotate(0)">
+        <title>Fun (2,3): F3</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">F3</text>
+      </g>
+      <g class="binding" data-row="2" data-col="4" data-action="Pause" transform="translate(466 448) rotate(0)">
+        <title>Fun (2,4): Pause</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:19.01px">Pause</text>
+      </g>
+      <g class="binding" data-row="2" data-col="5" data-action="No" transform="translate(766 448) rotate(0)">
+        <title>Fun (2,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="6" data-action="No" transform="translate(846 438) rotate(0)">
+        <title>Fun (2,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="7" data-action="No" transform="translate(926 412) rotate(0)">
+        <title>Fun (2,7): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+        <title>Fun (2,8): RAlt</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7" />
+        <text class="main" x="0" y="7" style="font-size:22.00px">AltGr</text>
+      </g>
+      <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
+        <title>Fun (2,9): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="2" data-action="Application" transform="translate(387 511) rotate(0)">
+        <title>Fun (3,2): Application</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:20.66px">Menu</text>
+      </g>
+      <g class="binding" data-row="3" data-col="3" data-action="Space" transform="translate(480 523) rotate(15)">
+        <title>Fun (3,3): Space</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:18.92px">Space</text>
+      </g>
+      <g class="binding" data-row="3" data-col="4" data-action="Tab" transform="translate(561 558) rotate(30)">
+        <title>Fun (3,4): Tab</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">Tab</text>
+      </g>
+      <g class="binding" data-row="3" data-col="5" data-action="No" transform="translate(671 558) rotate(-30)">
+        <title>Fun (3,5): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="6" data-action="No" transform="translate(752 523) rotate(-15)">
+        <title>Fun (3,6): No</title>
+        <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
+        <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
+      </g>
+      <g class="binding" data-row="3" data-col="7" data-action="No" transform="translate(845 511) rotate(0)">
+        <title>Fun (3,7): No; held selector from Base</title>
+        <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ffe8e8;stroke:#7f0000;stroke-width:1.7" />
+        <text class="flag" x="0" y="-18" style="fill:#7f0000;font-size:12.00px">HELD</text>
+        <text class="main" x="0" y="1" style="font-size:28.00px">Del</text>
+        <text class="sub" x="0" y="22" style="fill:#7f0000;font-size:18.00px">Fun</text>
+      </g>
+    </svg>
+  </g>
+  <g id="quick-reference">
+    <text x="306" y="732" font-size="6.8" fill="#595959" font-weight="400" text-anchor="middle">Home-row: GUI A/O · Alt R/I · Ctrl S/E · Shift T/N · AltGr X/.</text>
+    <text x="306" y="743" font-size="6.8" fill="#595959" font-weight="400" text-anchor="middle">Caps Word: Nav + M · Bootloader: layer thumb + 2× same-hand Q / ' key</text>
+    <text x="306" y="754" font-size="6.8" fill="#595959" font-weight="400" text-anchor="middle">Media: USB/BLE · BT0–BT3 · Bluetooth re-pair: hold profile 5s</text>
+    <text x="306" y="765" font-size="6.8" fill="#595959" font-weight="400" text-anchor="middle">Miryoku by manna-harbour · US Letter · portrait · 100% scale · no extra margins or print headers</text>
+  </g>
 </svg>

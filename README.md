@@ -17,7 +17,15 @@ the complete keymap; `vial.json` exposes all 36 physical keys for remapping.
 This sample uses Miryoku's default **Colemak Mod-DH** alphas and seven layers.
 The central screen displays the matching layer names.
 
-![REMAKE Miryoku keymap with all seven layers and tap/hold legends](assets/keymap.svg)
+![Printable REMAKE Miryoku keymap with centered Base and thumb-grouped layers](assets/keymap.svg)
+
+[Open or print the keymap](assets/keymap.svg): all seven layers and
+quick reminders on **US Letter, portrait**. Base is centered above two columns:
+left-thumb layers **Nav / Mouse / Media** on the left, right-thumb layers
+**Num / Sym / Fun** on the right. Both columns run home, inner, then outer thumb.
+The sheet preserves this sample's colors, Colemak Mod-DH bindings, and physical
+key positions. Print at **100% / Actual size**, with **no extra page margins**
+and browser headers/footers off; the artwork includes a ⅓-inch content margin.
 
 ```text
 Q       W       F       P       B       J       L       U       Y       '
