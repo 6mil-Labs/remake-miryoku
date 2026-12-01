@@ -356,13 +356,74 @@ fn held_home_row_modifiers_are_mirrored_super_alt_ctrl_shift() {
         (3, Mods::LSHIFT),
         (6, Mods::RSHIFT),
         (7, Mods::RCTRL),
-        (8, Mods::RALT),
+        (8, Mods::LALT),
         (9, Mods::RGUI),
     ] {
         let trace = sequence(&[Down(1, col), Wait(210), Up(1, col)]);
         assert!(trace.presses.is_empty());
         assert!(trace.modifiers.contains(&want.into_bits()));
         assert_eq!(trace.modifiers.last(), Some(&0));
+    }
+}
+
+#[test]
+fn base_ring_finger_taps_type_letters_and_holds_keep_alt_separate_from_altgr() {
+    for (row, col, tap, mods) in [
+        (1, 1, K::R, 0x04),
+        (1, 8, K::I, 0x04),
+        (2, 1, K::X, 0x40),
+        (2, 8, K::Dot, 0x40),
+    ] {
+        let trace = sequence(&[Down(row, col), Up(row, col), Wait(250)]);
+        assert_eq!(trace.presses, [(tap, 0)]);
+        assert_eq!(trace.held, [0; 6]);
+        let trace = sequence(&[Down(row, col), Wait(210), Up(row, col)]);
+        assert!(trace.presses.is_empty());
+        assert!(trace.modifiers.contains(&mods));
+        assert!(trace.modifiers.iter().all(|m| *m == 0 || *m == mods));
+        assert_eq!(trace.modifiers.last(), Some(&0));
+    }
+}
+
+#[test]
+fn all_sublayers_offer_distinct_left_alt_and_altgr_on_the_supporting_hand() {
+    for (thumb, col) in [(2, 1), (3, 1), (4, 1), (5, 8), (6, 8), (7, 8)] {
+        for (row, mods) in [(1, 0x04), (2, 0x40)] {
+            let trace = sequence(&[
+                Down(3, thumb),
+                Wait(210),
+                Down(row, col),
+                Up(row, col),
+                Up(3, thumb),
+            ]);
+            assert!(trace.presses.is_empty());
+            assert!(trace.modifiers.contains(&mods));
+            assert!(trace.modifiers.iter().all(|m| *m == 0 || *m == mods));
+            assert_eq!(trace.modifiers.last(), Some(&0));
+            assert_eq!(trace.layers.last(), Some(&0));
+        }
+    }
+}
+
+#[test]
+fn fun_ctrl_alt_function_chords_send_left_alt_not_altgr_and_release_cleanly() {
+    for (col, key) in [(1, K::F1), (2, K::F2)] {
+        let trace = sequence(&[
+            Down(3, 7),
+            Wait(210),
+            Down(1, 7),
+            Down(1, 8),
+            Down(2, col),
+            Up(2, col),
+            Up(1, 8),
+            Up(1, 7),
+            Up(3, 7),
+        ]);
+        // HID modifier bits: right Ctrl (0x10) plus left Alt (0x04).
+        assert_eq!(trace.presses, [(key, 0x14)]);
+        assert_eq!(trace.modifiers.last(), Some(&0));
+        assert_eq!(trace.held, [0; 6]);
+        assert_eq!(trace.layers.last(), Some(&0));
     }
 }
 

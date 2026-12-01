@@ -22,12 +22,13 @@ map = """
 layers = 7
 # Portable default Miryoku (Colemak Mod-DH), based on Miryoku Babel
 # 64791c9f895e9b49809e36420ebbf1b8573288cc. No Auto Shift or layer locks.
+# Ordinary Alt is LAlt on both hands; RAlt/AltGr is below it on X/Dot.
 
 [[keymap.layer]]
 name = "Base"
 keys = """
 Q           W            F             P             B       J       L             U             Y             Quote
-MT(A,LGui)  MT(R,LAlt)   MT(S,LCtrl)   MT(T,LShift)   G       M       MT(N,RShift)  MT(E,RCtrl)   MT(I,RAlt)    MT(O,RGui)
+MT(A,LGui)  MT(R,LAlt)   MT(S,LCtrl)   MT(T,LShift)   G       M       MT(N,RShift)  MT(E,RCtrl)   MT(I,LAlt)    MT(O,RGui)
 Z           MT(X,RAlt)  C             D             V       K       H             Comma         MT(Dot,RAlt)  Slash
                          LT(3,Escape,THUMB) LT(1,Space,THUMB) LT(2,Tab,THUMB) LT(5,Enter,THUMB) LT(4,Backspace,THUMB) LT(6,Delete,THUMB)
 """
@@ -63,7 +64,7 @@ No     RAlt  No     No      No  User7  User0           User1          User2     
 name = "Num"
 keys = """
 LeftBracket 7 8 9 RightBracket  No No     No     No    TD(0)
-Semicolon   4 5 6 Equal         No RShift RCtrl  RAlt  RGui
+Semicolon   4 5 6 Equal         No RShift RCtrl  LAlt  RGui
 Grave       1 2 3 Backslash     No No     No     RAlt  No
               Dot 0 Minus       No No No
 """
@@ -72,7 +73,7 @@ Grave       1 2 3 Backslash     No No     No     RAlt  No
 name = "Sym"
 keys = """
 WM(LeftBracket,LShift) WM(7,LShift) WM(8,LShift) WM(9,LShift) WM(RightBracket,LShift) No No     No     No    TD(0)
-WM(Semicolon,LShift)   WM(4,LShift) WM(5,LShift) WM(6,LShift) WM(Equal,LShift)        No RShift RCtrl  RAlt  RGui
+WM(Semicolon,LShift)   WM(4,LShift) WM(5,LShift) WM(6,LShift) WM(Equal,LShift)        No RShift RCtrl  LAlt  RGui
 WM(Grave,LShift)       WM(1,LShift) WM(2,LShift) WM(3,LShift) WM(Backslash,LShift)    No No     No     RAlt  No
                                    WM(9,LShift) WM(0,LShift) WM(Minus,LShift)        No No No
 """
@@ -81,7 +82,7 @@ WM(Grave,LShift)       WM(1,LShift) WM(2,LShift) WM(3,LShift) WM(Backslash,LShif
 name = "Fun"
 keys = """
 F12 F7 F8 F9 PrintScreen  No No     No     No    TD(0)
-F11 F4 F5 F6 ScrollLock   No RShift RCtrl  RAlt  RGui
+F11 F4 F5 F6 ScrollLock   No RShift RCtrl  LAlt  RGui
 F10 F1 F2 F3 Pause        No No     No     RAlt  No
         Application Space Tab No No No
 """

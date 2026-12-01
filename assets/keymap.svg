@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3692" viewBox="0 0 1200 3692" role="img" aria-labelledby="title description">
 <title id="title">REMAKE Miryoku — all layers</title>
 <desc id="description">36-key REMAKE split keyboard. Each layer is shown in typing orientation with staggered columns and three thumbs per hand. Lower legends on dual-function keys show hold actions; tinted thumbs on sublayers mark the held selector. Down triangles are transparent bindings, and dashes are disabled bindings. Colors use Modus Operandi.</desc>
-<metadata>keyboard.toml sha256: a17932a280042fe6106a0ad9eadb727e472afa42ccc42e1146bfefdcefef5a92; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
+<metadata>keyboard.toml sha256: 3b58a4ac3923bdce55f2812a13186c9b39f89a5bb9f9535e6812ea4a6493463e; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
 <style>
 text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 .binding text{fill:#000000}
@@ -119,11 +119,11 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <text class="main" x="0" y="1" style="font-size:21.0px">E</text>
 <text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Ctrl</text>
 </g>
-<g class="binding" data-row="1" data-col="8" data-action="MT(I,RAlt)" transform="translate(1006 364) rotate(0)">
-<title>Base (1,8): MT(I,RAlt)</title>
+<g class="binding" data-row="1" data-col="8" data-action="MT(I,LAlt)" transform="translate(1006 364) rotate(0)">
+<title>Base (1,8): MT(I,LAlt)</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="1" style="font-size:21.0px">I</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Alt</text>
+<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: L Alt</text>
 </g>
 <g class="binding" data-row="1" data-col="9" data-action="MT(O,RGui)" transform="translate(1086 412) rotate(0)">
 <title>Base (1,9): MT(O,RGui)</title>
@@ -140,7 +140,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <title>Base (2,1): MT(X,RAlt)</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="1" style="font-size:21.0px">X</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Alt</text>
+<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="2" data-action="C" transform="translate(306 412) rotate(0)">
 <title>Base (2,2): C</title>
@@ -176,7 +176,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <title>Base (2,8): MT(Dot,RAlt)</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="1" style="font-size:21.0px">.</text>
-<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: R Alt</text>
+<text class="sub" x="0" y="22" style="fill:#624416" textLength="64" lengthAdjust="spacingAndGlyphs">hold: AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="9" data-action="Slash" transform="translate(1086 484) rotate(0)">
 <title>Base (2,9): Slash</title>
@@ -338,7 +338,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 922) rotate(0)">
 <title>Nav (2,1): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 898) rotate(0)">
 <title>Nav (2,2): No</title>
@@ -535,7 +535,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 1408) rotate(0)">
 <title>Mouse (2,1): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 1384) rotate(0)">
 <title>Mouse (2,2): No</title>
@@ -730,7 +730,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 1894) rotate(0)">
 <title>Media (2,1): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 1870) rotate(0)">
 <title>Media (2,2): No</title>
@@ -907,10 +907,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
 </g>
-<g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 2308) rotate(0)">
-<title>Num (1,8): RAlt</title>
+<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 2308) rotate(0)">
+<title>Num (1,8): LAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
 </g>
 <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 2356) rotate(0)">
 <title>Num (1,9): RGui</title>
@@ -960,7 +960,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 2380) rotate(0)">
 <title>Num (2,8): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 2428) rotate(0)">
 <title>Num (2,9): No</title>
@@ -1096,10 +1096,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
 </g>
-<g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 2794) rotate(0)">
-<title>Sym (1,8): RAlt</title>
+<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 2794) rotate(0)">
+<title>Sym (1,8): LAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
 </g>
 <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 2842) rotate(0)">
 <title>Sym (1,9): RGui</title>
@@ -1149,7 +1149,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 2866) rotate(0)">
 <title>Sym (2,8): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 2914) rotate(0)">
 <title>Sym (2,9): No</title>
@@ -1285,10 +1285,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
 <text class="main" x="0" y="7" style="font-size:21.0px">R Ctrl</text>
 </g>
-<g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 3280) rotate(0)">
-<title>Fun (1,8): RAlt</title>
+<g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 3280) rotate(0)">
+<title>Fun (1,8): LAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">L Alt</text>
 </g>
 <g class="binding" data-row="1" data-col="9" data-action="RGui" transform="translate(1086 3328) rotate(0)">
 <title>Fun (1,9): RGui</title>
@@ -1338,7 +1338,7 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 3352) rotate(0)">
 <title>Fun (2,8): RAlt</title>
 <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#f8f0d0;stroke:#624416;stroke-width:1.7"/>
-<text class="main" x="0" y="7" style="font-size:21.0px">R Alt</text>
+<text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
 </g>
 <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 3400) rotate(0)">
 <title>Fun (2,9): No</title>

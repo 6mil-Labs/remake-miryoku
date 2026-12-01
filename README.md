@@ -25,8 +25,13 @@ A/GUI   R/Alt   S/Ctrl  T/Shift G       M       N/Shift E/Ctrl  I/Alt   O/GUI
 Z       X/AltGr C       D       V       K       H       ,       ./AltGr /
 ```
 
-The home-row modifiers are mirrored between hands. AltGr uses right Alt.
-Symbol bindings assume a **US host keyboard layout**.
+The home-row modifier positions are mirrored between hands. Ordinary Alt
+sends **LAlt on both hands**; AltGr uses **RAlt**, separately on the bottom-row
+ring-finger keys (X and `.`). Sublayers keep LAlt on the supporting hand's
+home row and AltGr directly below it. Other right-hand home-row modifiers
+retain their right-side keycodes. Symbol bindings assume a **US host keyboard layout**.
+For Linux TTY switching, hold right-third Delete for Fun, hold the base E + I
+positions (RCtrl + LAlt), and tap X for F1 or C for F2.
 
 Each thumb taps a key and holds a layer. From left to right:
 
